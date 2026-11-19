@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="dashboard">
+
+        <aside class="sidebar">
+            <h2>🎓 StudentHub</h2>
+
+            <ul>
+                <li>Dashboard</li>
+                <li>Students</li>
+                <li>Settings</li>
+            </ul>
+        </aside>
+
+        <main class="main-content">
+
+            <h1>Student Dashboard</h1>
+            <p>Welcome to your student management system.</p>
+
+            <div class="cards">
+
+                <div class="card">
+                    <h3>Total Students</h3>
+                    <p id="totalStudents">0</p>
+                </div>
+
+                <div class="card">
+                    <h3>Average Marks</h3>
+                    <p id="averageMarks">0%</p>
+                </div>
+
+                <div class="card">
+                    <h3>Passed</h3>
+                    <p id="passedStudents">0</p>
+                </div>
+
+                <div class="card">
+                    <h3>Failed</h3>
+                    <p id="failedStudents">0</p>
+                </div>
+
+            </div>
+
+            <section class="student-section">
+
+                <h2>Students</h2>
+
+                <input type="text" id="searchInput" placeholder="Search student...">
+
+                <form id="studentForm">
+
+                    <input type="text" id="studentName" placeholder="Student name" required>
+
+                    <input type="text" id="studentCourse" placeholder="Course" required>
+
+                    <input type="number" id="studentMarks" placeholder="Marks (0-100)" min="0" max="100" required>
+
+                    <button type="submit">Add Student</button>
+
+                </form>
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Name</th>
+                            <th>Course</th>
+                            <th>Marks</th>
+                            <th>Grade</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="studentTable">
+                    </tbody>
+                </table>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <script src="script.js"></script>
+    <footer><em>@made by martin muchemi</em> <br>
+       <b>contact:</b>0118279208 <br>
+       <b>Email:</b>martohtylor95@gmail.com
+    </footer>
+</body>
+</html>
